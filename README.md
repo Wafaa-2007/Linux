@@ -30,8 +30,8 @@ using Linux commands and Bash scripts.
 
 ## How to Run
 
-    git clone https://github.com/Wafaa-2007/Linux-project.git
-    cd Linux-project
+    git clone https://github.com/Wafaa-2007/Linux.git
+    cd Linux
     chmod +x *.sh
 
 Everything at once (bonus automation script):
