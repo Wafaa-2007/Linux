@@ -1,5 +1,12 @@
 # TechNova Solutions - Linux Administration Project
 
+## Team Members
+- Seif Ayman Ahmed
+- Abdelrahman Samir Abdelrahman
+- Suhaila Muhammed Hassan
+- Wafaa Farahat Elshiekh
+- Nada Khaled Abdelhay
+
 Borg El Arab Technological University - Information Technology Department - Second Level
 Course: Linux - Instructor: Dr. Eman Shawky
 

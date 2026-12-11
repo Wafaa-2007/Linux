@@ -1,5 +1,7 @@
 # Project Report - TechNova Solutions Linux Environment
 
+**Team Members:** Seif Ayman Ahmed - Abdelrahman Samir Abdelrahman - Suhaila Muhammed Hassan - Wafaa Farahat Elshiekh - Nada Khaled Abdelhay
+
 ## Summary
 We acted as the IT department of TechNova Solutions and configured an Ubuntu environment with
 users, groups, department directories, permissions, search/backup tools and monitoring.
